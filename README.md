@@ -7,9 +7,9 @@
    Quickly create natural-looking terrain with customizable noise parameters. This tool is designed to create simple terrains that do not require manual painting
 	<br />
 	·
-	<a href="https://github.com/Dragonboon/Terrainy/issues/new?assignees=sempitern0&labels=%F0%9F%90%9B+bug&projects=&template=bug_report.md&title=">Report Bug</a>
+	<a href="https://github.com/thirteenthseat/Terrainy/issues/new?assignees=thirteenthseat&labels=%F0%9F%90%9B+bug&projects=&template=bug_report.md&title=">Report Bug</a>
 	·
-	<a href="https://github.com/Dragonboon/Terrainy/issues/new?assignees=sempitern0&labels=%E2%AD%90+feature&projects=&template=feature_request.md&title=">Request Features</a>
+	<a href="https://github.com/thirteenthseat/Terrainy/issues/new?assignees=thirteenthseat&labels=%E2%AD%90+feature&projects=&template=feature_request.md&title=">Request Features</a>
   </p>
 </div>
 
@@ -81,7 +81,7 @@
 
 # 📦 Installation
 
-1. [Download Latest Release](https://github.com/Dragonboon/Terrainy/releases/latest)
+1. [Download Latest Release](https://github.com/thirteenthseat/Terrainy/releases/latest)
 2. Unpack the `addons/terrainy` folder into your `/addons` folder within the Godot project
 3. Enable this addon within the Godot settings: `Project > Project Settings > Plugins`
 
